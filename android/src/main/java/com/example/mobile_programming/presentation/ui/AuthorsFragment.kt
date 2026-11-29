@@ -6,7 +6,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.ListView
 import androidx.fragment.app.Fragment
-import com.example.mobile_programming.R
+import com.example.mygame.R
 import com.example.mobile_programming.presentation.ui.adapters.AuthorAdapter
 import com.example.mobile_programming.domain.models.Author
 

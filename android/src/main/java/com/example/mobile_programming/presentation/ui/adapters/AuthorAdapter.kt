@@ -7,7 +7,7 @@ import android.view.ViewGroup
 import android.widget.BaseAdapter
 import android.widget.ImageView
 import android.widget.TextView
-import com.example.mobile_programming.R
+import com.example.mygame.R
 import com.example.mobile_programming.domain.models.Author
 
 class AuthorAdapter(

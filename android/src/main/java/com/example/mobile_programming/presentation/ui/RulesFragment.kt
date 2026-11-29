@@ -6,7 +6,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.webkit.WebView
 import androidx.fragment.app.Fragment
-import com.example.mobile_programming.R
+import com.example.mygame.R
 
 class RulesFragment : Fragment() {
 

@@ -7,7 +7,7 @@ import android.content.ComponentName
 import android.content.Context
 import android.content.Intent
 import android.widget.RemoteViews
-import com.example.mobile_programming.R
+import com.example.mygame.R
 import com.example.mobile_programming.domain.models.GoldRate
 import com.example.mobile_programming.domain.repository.GoldRateRepository
 import kotlinx.coroutines.CoroutineScope

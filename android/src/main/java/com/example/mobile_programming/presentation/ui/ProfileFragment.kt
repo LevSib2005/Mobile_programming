@@ -9,7 +9,7 @@ import android.widget.TextView
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
 import com.example.mobile_programming.MainActivity
-import com.example.mobile_programming.R
+import com.example.mygame.R
 import com.example.mobile_programming.data.local.SessionManager
 import com.example.mobile_programming.domain.repository.UserRepository
 import kotlinx.coroutines.launch
