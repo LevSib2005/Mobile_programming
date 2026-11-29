@@ -3,6 +3,7 @@ package com.example.mobile_programming
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
 import androidx.fragment.app.commit
+import com.example.mygame.R
 import com.example.mobile_programming.data.local.SessionManager
 import com.example.mobile_programming.presentation.ui.AuthFragment
 import com.example.mobile_programming.presentation.ui.MainTabsFragment
