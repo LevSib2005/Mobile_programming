@@ -6,7 +6,7 @@ import androidx.room.Index
 import androidx.room.PrimaryKey
 
 @Entity(
-    tableName = "scores",
+    tableName = "platformer_scores",
     foreignKeys = [
         ForeignKey(
             entity = UserEntity::class,
@@ -15,13 +15,13 @@ import androidx.room.PrimaryKey
             onDelete = ForeignKey.CASCADE
         )
     ],
-    indices = [Index(value = ["userId"], unique = true)]
+    indices = [Index("userId")]
 )
 data class ScoreEntity(
-    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    @PrimaryKey val roundId: String,
     val userId: Long,
     val score: Int,
-    val difficulty: Int,
+    val deaths: Int,
     val roundTime: Int,
     val updatedAt: Long
 )
