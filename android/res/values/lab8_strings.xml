@@ -1,0 +1,20 @@
+<resources>
+    <string name="widget_gold_loading">Загрузка...</string>
+    <string name="widget_gold_rate">Золото: %1$s ₽/г</string>
+
+    <string name="arena_start">Начать раунд</string>
+    <string name="arena_settings">Настройки игры</string>
+    <string name="arena_duration_value">Длительность раунда: %1$d сек.</string>
+    <string name="arena_records">Рекорды</string>
+    <string name="arena_top">Общий топ-3</string>
+    <string name="arena_personal">Мой топ-3</string>
+    <string name="arena_sort">Порядок сортировки</string>
+    <string name="arena_no_records">Пока нет рекордов</string>
+    <string name="arena_rank">%1$d.</string>
+    <string name="arena_record_details">Смерти: %1$d · Раунд: %2$d сек.</string>
+
+    <string-array name="arena_record_sort">
+        <item>По очкам</item>
+        <item>По смертям</item>
+    </string-array>
+</resources>
